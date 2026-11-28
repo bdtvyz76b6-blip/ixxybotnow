@@ -30,7 +30,7 @@
       "sub_basic_30"
     ],
     "last_bonus": 1793464520.1179302,
-    "balance": 4,
+    "balance": 180004,
     "pass_until": null,
     "last_pass_bonus": 1795049047.2935393,
     "last_game": 0,
@@ -120,6 +120,12 @@
         "kind": "buy",
         "note": "SUPRA 7 дн.",
         "at": "2026-11-28T18:11:26.031161+00:00"
+      },
+      {
+        "amount": 180000,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-11-28T18:43:58.335005+00:00"
       }
     ],
     "bonus_last_date": "2026-11-26",
