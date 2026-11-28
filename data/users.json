@@ -747,7 +747,9 @@
     ],
     "theme": "violet",
     "sub_token": "Ogc-EGbcN4h4gH22",
-    "notify": true
+    "notify": true,
+    "discount": 25,
+    "bonus_last_date": "2026-11-28"
   },
   "8139061923": {
     "id": 8139061923,
