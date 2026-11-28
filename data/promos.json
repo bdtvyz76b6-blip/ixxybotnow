@@ -58,7 +58,9 @@
     "value": 730,
     "tariff": "supra",
     "max_uses": 1,
-    "used_by": [],
+    "used_by": [
+      6312016802
+    ],
     "gift": true
   }
 ]
