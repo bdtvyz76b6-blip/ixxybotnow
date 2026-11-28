@@ -739,7 +739,9 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "Ogc-EGbcN4h4gH22",
+    "notify": true
   },
   "8139061923": {
     "id": 8139061923,
