@@ -230,9 +230,7 @@
     "subs": {
       "supra": {
         "started_at": "2026-09-25T10:22:05.811120+00:00",
-        "expires_at": "2026-11-28T08:24:04.754001+00:00",
-        "filename": "servers/user_29bdbac61c51e4e6.json",
-        "raw_link": "https://raw.githubusercontent.com/bdtvyz76b6-blip/ixxybotnow/main/servers/user_29bdbac61c51e4e6.json"
+        "expires_at": "2026-12-05T18:17:28.382853+00:00"
       }
     },
     "trial_used": true,
@@ -253,7 +251,8 @@
       "violet"
     ],
     "theme": "violet",
-    "discount": 20
+    "discount": 20,
+    "purchases_count": 1
   },
   "5735189396": {
     "id": 5735189396,
