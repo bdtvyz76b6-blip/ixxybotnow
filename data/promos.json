@@ -51,5 +51,14 @@
     "used_by": [
       6312016802
     ]
+  },
+  {
+    "code": "GIFT-18D671",
+    "type": "days",
+    "value": 730,
+    "tariff": "supra",
+    "max_uses": 1,
+    "used_by": [],
+    "gift": true
   }
 ]
