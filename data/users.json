@@ -30,7 +30,7 @@
       "sub_basic_30"
     ],
     "last_bonus": 1793464520.1179302,
-    "balance": 178404,
+    "balance": 177604,
     "pass_until": null,
     "last_pass_bonus": 1795049047.2935393,
     "last_game": 0,
@@ -132,6 +132,12 @@
         "kind": "buy",
         "note": "Подарок SUPRA 730 дн.",
         "at": "2026-11-28T18:44:23.120338+00:00"
+      },
+      {
+        "amount": -800,
+        "kind": "buy",
+        "note": "SUPRA 365 дн.",
+        "at": "2026-11-29T09:52:29.844106+00:00"
       }
     ],
     "bonus_last_date": "2026-11-26",
