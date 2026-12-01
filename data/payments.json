@@ -589,5 +589,21 @@
     "activated": false,
     "created_at": "2026-12-01T12:49:43.246365+00:00",
     "paid_at": null
+  },
+  {
+    "payment_id": "01a23320-5c82-7210-a5b7-498d4061fec7",
+    "user_id": 6312016802,
+    "kind": "sub",
+    "item_type": "basic",
+    "item_id": null,
+    "days": 365,
+    "amount_rub": 500,
+    "discount_pct": 0,
+    "order_id": null,
+    "method": "sbp",
+    "status": "pending",
+    "activated": false,
+    "created_at": "2026-12-01T19:41:28.696997+00:00",
+    "paid_at": null
   }
 ]
