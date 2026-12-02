@@ -30,13 +30,13 @@
       "sub_basic_30"
     ],
     "last_bonus": 1793464520.1179302,
-    "balance": 1262,
+    "balance": 1163,
     "pass_until": null,
     "last_pass_bonus": 1795049047.2935393,
     "last_game": 0,
     "discount": 0,
     "ref_count": 1,
-    "theme": "violet",
+    "theme": "obsidian",
     "streak": 5,
     "last_streak_date": "2026-11-19",
     "last_fortune": 1795298397.7359273,
@@ -180,6 +180,12 @@
         "kind": "admin",
         "note": "Корректировка",
         "at": "2026-12-02T22:12:32.646564+00:00"
+      },
+      {
+        "amount": -99,
+        "kind": "buy",
+        "note": "Тема 🖤 Obsidian",
+        "at": "2026-12-02T22:12:59.482697+00:00"
       }
     ],
     "bonus_last_date": "2026-12-02",
@@ -191,7 +197,8 @@
     "notify": false,
     "banned": false,
     "themes": [
-      "violet"
+      "violet",
+      "obsidian"
     ],
     "ref_by": null,
     "advent_claimed": []
