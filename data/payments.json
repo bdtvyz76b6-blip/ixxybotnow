@@ -633,7 +633,7 @@
     "discount_pct": 0,
     "order_id": null,
     "method": "sbp",
-    "status": "pending",
+    "status": "cancelled",
     "activated": false,
     "created_at": "2026-12-02T19:57:23.206834+00:00",
     "paid_at": null
