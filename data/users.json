@@ -7,7 +7,7 @@
     "subs": {
       "supra": {
         "started_at": "2026-11-21T21:56:29.839003+00:00",
-        "expires_at": "2031-01-28T21:56:29.839003+00:00"
+        "expires_at": "2032-01-28T21:56:29.839003+00:00"
       },
       "basic": {
         "started_at": "2026-11-25T07:00:27.558699+00:00",
@@ -168,7 +168,7 @@
     "notify_expiry": true,
     "notify_promo": true,
     "phone": "79803630808",
-    "purchases_count": 10,
+    "purchases_count": 11,
     "sub_token": "2MM16EomknujB8-k",
     "notify": false,
     "banned": false,
