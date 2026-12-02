@@ -186,7 +186,8 @@
     "banned": false,
     "themes": [
       "violet"
-    ]
+    ],
+    "ref_by": null
   },
   "6215130536": {
     "id": 6215130536,
@@ -246,7 +247,12 @@
     ],
     "last_reminder": {
       "thanks": "2026-11-26T20:11:33.581349+00:00"
-    }
+    },
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "bonus_last_date": ""
   },
   "1972672627": {
     "id": 1972672627,
@@ -276,7 +282,14 @@
     "notify": true,
     "last_reminder": {
       "thanks": "2026-11-26T20:11:33.581349+00:00"
-    }
+    },
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "discount": 0,
+    "bonus_last_date": "",
+    "purchases_count": 0
   },
   "1537995028": {
     "id": 1537995028,
@@ -310,7 +323,13 @@
     "discount": 10,
     "purchases_count": 2,
     "sub_token": "oBaTQm_AB28LGTdj",
-    "notify": true
+    "notify": true,
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "bonus_last_date": ""
   },
   "5735189396": {
     "id": 5735189396,
@@ -321,7 +340,20 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "Fjr3ALNTbo_46gAQ",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "username": "",
+    "first_name": ""
   },
   "6100622005": {
     "id": 6100622005,
@@ -388,7 +420,13 @@
     ],
     "last_reminder": {
       "thanks": "2026-11-26T20:11:33.581349+00:00"
-    }
+    },
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "discount": 0,
+    "purchases_count": 0
   },
   "1773877585": {
     "id": 1773877585,
@@ -422,7 +460,12 @@
     "purchases_count": 0,
     "themes": [
       "violet"
-    ]
+    ],
+    "sub_token": "M_TsF7_ej9bIsXvP",
+    "ref_by": null,
+    "ref_count": 0,
+    "notes": "",
+    "notify": true
   },
   "1074390971": {
     "id": 1074390971,
@@ -438,7 +481,20 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "e6AiQuUCutq08lYs",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0,
+    "username": "",
+    "first_name": ""
   },
   "7948161220": {
     "id": 7948161220,
@@ -451,7 +507,18 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "c8v9fKtLLl-eE0Nw",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "6900520193": {
     "id": 6900520193,
@@ -480,7 +547,14 @@
     "operations": [],
     "themes": [
       "violet"
-    ]
+    ],
+    "sub_token": "eID1NJnQ0m8v0ifs",
+    "ref_by": null,
+    "ref_count": 0,
+    "notes": "",
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "1433850139": {
     "id": 1433850139,
@@ -513,7 +587,16 @@
     ],
     "last_reminder": {
       "thanks": "2026-11-26T20:11:33.581349+00:00"
-    }
+    },
+    "sub_token": "L25ANpF_k-l3rGV_",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "5787533902": {
     "id": 5787533902,
@@ -539,7 +622,16 @@
     ],
     "last_reminder": {
       "nudge": "2026-11-29T20:12:19.602212+00:00"
-    }
+    },
+    "sub_token": "w_z9S5-2zlGlVC42",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "5880870738": {
     "id": 5880870738,
@@ -552,7 +644,18 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "Ai3qQ3blxHUcMFk0",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "8378800425": {
     "id": 8378800425,
@@ -565,7 +668,18 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "OE4dXEFaOxj7HOaJ",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "8586167429": {
     "id": 8586167429,
@@ -578,7 +692,18 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "5CHmBG8wsLZta-ir",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "6340890180": {
     "id": 6340890180,
@@ -594,7 +719,16 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "Ye2TvaqrhZfFy7BK",
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "8950023034": {
     "id": 8950023034,
@@ -610,7 +744,16 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "W451XSET36NBHZ8U",
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "7664400923": {
     "id": 7664400923,
@@ -627,7 +770,15 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "2gHq_TCubmTe2Lqk",
+    "ref_paid": false,
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "6459284051": {
     "id": 6459284051,
@@ -644,7 +795,15 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "P81-6HmkBO3SuvjW",
+    "ref_paid": false,
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "6698541090": {
     "id": 6698541090,
@@ -667,7 +826,14 @@
       "violet"
     ],
     "theme": "violet",
-    "purchases_count": 1
+    "purchases_count": 1,
+    "sub_token": "x6HSQ6V8F_oTkRVB",
+    "ref_paid": false,
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true
   },
   "1075107638": {
     "id": 1075107638,
@@ -684,7 +850,15 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "s_a7u87QDwiQu4Sg",
+    "ref_paid": false,
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "8278839053": {
     "id": 8278839053,
@@ -697,7 +871,18 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "Gg4Bm4uu9Uc7Dkhc",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "7543995908": {
     "id": 7543995908,
@@ -717,7 +902,14 @@
     "theme": "violet",
     "last_reminder": {
       "nudge": "2026-11-29T20:12:19.602212+00:00"
-    }
+    },
+    "sub_token": "7sYAhUoG4CSc7Sqb",
+    "ref_paid": false,
+    "balance": 0,
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "5760716779": {
     "id": 5760716779,
@@ -746,7 +938,14 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "eXm2AhjrnCd6JpHy",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "6788140874": {
     "id": 6788140874,
@@ -775,7 +974,14 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "6pVEpR_2YTiWu8fx",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "8726149391": {
     "id": 8726149391,
@@ -812,7 +1018,10 @@
     "sub_token": "Ogc-EGbcN4h4gH22",
     "notify": true,
     "discount": 25,
-    "bonus_last_date": "2026-11-28"
+    "bonus_last_date": "2026-11-28",
+    "ref_paid": false,
+    "last_reminder": {},
+    "purchases_count": 0
   },
   "8139061923": {
     "id": 8139061923,
@@ -839,7 +1048,13 @@
     "theme": "violet",
     "last_reminder": {
       "nudge": "2026-11-29T20:12:19.602212+00:00"
-    }
+    },
+    "sub_token": "H8EYSYPkbceD_44o",
+    "ref_paid": false,
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "7759999845": {
     "id": 7759999845,
@@ -863,7 +1078,14 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "zVLc7LK9MXnJ0Yvt",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "8203494891": {
     "id": 8203494891,
@@ -890,7 +1112,13 @@
     "theme": "violet",
     "last_reminder": {
       "nudge": "2026-11-29T20:12:19.602212+00:00"
-    }
+    },
+    "sub_token": "RlffSRU19sdYR-b-",
+    "ref_paid": false,
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "6595576842": {
     "id": 6595576842,
@@ -919,7 +1147,14 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "ptK0pO5HhOwc-CdE",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "6237770041": {
     "id": 6237770041,
@@ -952,7 +1187,14 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "Ww8gTuCDTLo29ufJ",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "7659840169": {
     "id": 7659840169,
@@ -981,7 +1223,14 @@
     "themes": [
       "violet"
     ],
-    "theme": "violet"
+    "theme": "violet",
+    "sub_token": "LGbvzRcx3DOon5aG",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "8713120076": {
     "id": 8713120076,
@@ -1008,7 +1257,14 @@
     "operations": [],
     "themes": [
       "violet"
-    ]
+    ],
+    "sub_token": "pu89S13CaT8wbn9z",
+    "ref_paid": false,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "8877056113": {
     "id": 8877056113,
@@ -1038,7 +1294,13 @@
     ],
     "last_reminder": {
       "nudge": "2026-11-29T20:12:19.602212+00:00"
-    }
+    },
+    "sub_token": "rOVeWddZzXnWFFh7",
+    "ref_paid": false,
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "5190177249": {
     "id": 5190177249,
@@ -1068,7 +1330,13 @@
     ],
     "last_reminder": {
       "nudge": "2026-11-29T20:12:19.602212+00:00"
-    }
+    },
+    "sub_token": "kGdT-5fnvAckGkIn",
+    "ref_paid": false,
+    "discount": 0,
+    "bonus_last_date": "",
+    "notify": true,
+    "purchases_count": 0
   },
   "7750476096": {
     "id": 7750476096,
@@ -1101,7 +1369,10 @@
     "notify": true,
     "last_reminder": {
       "nudge": "2026-11-29T20:12:19.602212+00:00"
-    }
+    },
+    "ref_paid": false,
+    "bonus_last_date": "",
+    "purchases_count": 0
   },
   "8457752857": {
     "id": 8457752857,
@@ -1138,7 +1409,11 @@
       "thanks": "2026-11-26T20:11:33.581349+00:00"
     },
     "sub_token": "YCt8B3HwOHEcpiSM",
-    "notify": true
+    "notify": true,
+    "ref_paid": false,
+    "discount": 0,
+    "bonus_last_date": "",
+    "purchases_count": 0
   },
   "6116670796": {
     "id": 6116670796,
@@ -1162,7 +1437,12 @@
     "operations": [],
     "themes": [
       "violet"
-    ]
+    ],
+    "sub_token": "PeJF0DYTBkBe3v86",
+    "bonus_last_date": "",
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0
   },
   "1045778728": {
     "id": 1045778728,
@@ -1186,7 +1466,12 @@
     "operations": [],
     "themes": [
       "violet"
-    ]
+    ],
+    "sub_token": "z-TZJKYVfdIheIbe",
+    "bonus_last_date": "",
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0
   },
   "7220067617": {
     "id": 7220067617,
