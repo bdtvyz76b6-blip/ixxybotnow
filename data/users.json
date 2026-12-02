@@ -152,7 +152,7 @@
     "phone": "79803630808",
     "purchases_count": 9,
     "sub_token": "2MM16EomknujB8-k",
-    "notify": true,
+    "notify": false,
     "banned": false,
     "themes": [
       "violet"
