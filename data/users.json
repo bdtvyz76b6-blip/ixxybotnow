@@ -1211,7 +1211,7 @@
     "subs": {
       "supra": {
         "started_at": "2026-12-02T08:52:30.024690+00:00",
-        "expires_at": "2027-01-01T08:52:30.024671+00:00"
+        "expires_at": "2027-01-03T08:52:30.024671+00:00"
       }
     },
     "sub_token": "J4G0spWgeWoUlJjM",
@@ -1226,7 +1226,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 1,
+    "purchases_count": 2,
     "username": "",
     "first_name": "Дима",
     "themes": [
