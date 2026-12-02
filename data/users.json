@@ -1208,7 +1208,12 @@
   "9178855260": {
     "id": 9178855260,
     "created_at": "2026-12-02T08:52:13.710316+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-02T08:52:30.024690+00:00",
+        "expires_at": "2027-01-01T08:52:30.024671+00:00"
+      }
+    },
     "sub_token": "J4G0spWgeWoUlJjM",
     "ref_by": null,
     "ref_count": 0,
@@ -1221,7 +1226,7 @@
     "operations": [],
     "notify": true,
     "trial_used": false,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "",
     "first_name": "Дима",
     "themes": [
