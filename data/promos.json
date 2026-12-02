@@ -62,5 +62,14 @@
       6312016802
     ],
     "gift": true
+  },
+  {
+    "code": "GIFT-848798",
+    "type": "days",
+    "value": 365,
+    "tariff": "supra",
+    "max_uses": 1,
+    "used_by": [],
+    "gift": true
   }
 ]
