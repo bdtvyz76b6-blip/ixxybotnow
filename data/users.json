@@ -30,13 +30,13 @@
       "sub_basic_30"
     ],
     "last_bonus": 1793464520.1179302,
-    "balance": 1163,
+    "balance": 984,
     "pass_until": null,
     "last_pass_bonus": 1795049047.2935393,
     "last_game": 0,
     "discount": 20,
     "ref_count": 1,
-    "theme": "obsidian",
+    "theme": "cyber",
     "streak": 5,
     "last_streak_date": "2026-11-19",
     "last_fortune": 1795298397.7359273,
@@ -186,6 +186,12 @@
         "kind": "buy",
         "note": "Тема 🖤 Obsidian",
         "at": "2026-12-02T22:12:59.482697+00:00"
+      },
+      {
+        "amount": -179,
+        "kind": "buy",
+        "note": "Тема 🌆 Cyberpunk",
+        "at": "2026-12-02T22:29:18.239156+00:00"
       }
     ],
     "bonus_last_date": "2026-12-03",
@@ -198,7 +204,8 @@
     "banned": false,
     "themes": [
       "violet",
-      "obsidian"
+      "obsidian",
+      "cyber"
     ],
     "ref_by": null,
     "advent_claimed": []
