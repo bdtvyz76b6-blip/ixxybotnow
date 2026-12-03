@@ -1651,5 +1651,29 @@
     ],
     "theme": "violet",
     "advent_claimed": []
+  },
+  "7631124462": {
+    "id": 7631124462,
+    "created_at": "2026-12-03T08:13:53.991152+00:00",
+    "subs": {},
+    "sub_token": "D2lSqsQXu86iqiRq",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "magnitsub",
+    "first_name": "vladislav",
+    "themes": [
+      "ultraviolet"
+    ],
+    "theme": "ultraviolet"
   }
 }
