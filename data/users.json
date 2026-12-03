@@ -1658,7 +1658,7 @@
     "subs": {
       "supra": {
         "started_at": "2026-12-03T08:14:29.627986+00:00",
-        "expires_at": "2026-12-05T08:14:29.627965+00:00"
+        "expires_at": "2026-12-12T08:14:29.627965+00:00"
       }
     },
     "sub_token": "D2lSqsQXu86iqiRq",
@@ -1673,7 +1673,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 1,
+    "purchases_count": 2,
     "username": "magnitsub",
     "first_name": "vladislav",
     "themes": [
