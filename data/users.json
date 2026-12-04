@@ -30,7 +30,7 @@
       "sub_basic_30"
     ],
     "last_bonus": 1793464520.1179302,
-    "balance": 44,
+    "balance": 16,
     "pass_until": null,
     "last_pass_bonus": 1795049047.2935393,
     "last_game": 0,
@@ -204,6 +204,12 @@
         "kind": "buy",
         "note": "SUPRA 90 дн.",
         "at": "2026-12-04T09:19:14.962767+00:00"
+      },
+      {
+        "amount": -28,
+        "kind": "buy",
+        "note": "MOBILE 1 дн.",
+        "at": "2026-12-04T09:21:35.885057+00:00"
       }
     ],
     "bonus_last_date": "2026-12-03",
