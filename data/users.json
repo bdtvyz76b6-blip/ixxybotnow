@@ -1691,7 +1691,8 @@
     "balance": 0,
     "discount": 0,
     "last_reminder": {
-      "thanks": "2026-12-03T08:15:26.820006+00:00"
+      "thanks": "2026-12-03T08:15:26.820006+00:00",
+      "exp:2026-12-12T08:14:29.627965+00:00:7d": true
     },
     "bonus_last_date": "",
     "operations": [],
