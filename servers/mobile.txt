@@ -6,16 +6,8 @@ vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@dash.tsukicloud.net:443?encryption=
 
 vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@dash.tsukicloud.net:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=max.ru&fp=firefox&pbk=U43MNi3YsWScHzseIh1Rg-5PaJFBrjyzLijN4QvKLBM&sid=9fd87fd0a58b5c01&spx=%2F&type=tcp&headerType=none#🇪🇺 🔥 Белые списки | №4
 
-vless://4e7b8cbc-2296-41f7-a4ef-1f0e02dc94e8@assets8.song69.fun:443?type=xhttp&encryption=none&security=tls&sni=assets8.song69.fun&fp=firefox&alpn=h2,http/1.1&path=/api/84269/download/&mode=packet-up#🇪🇺 🔥 Белые списки | №5
+vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@dashboard.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&sni=dashboard.tsukicloud.com&fp=firefox&pbk=o8I8CryIxZiWsW8zdFmwtXrofRTsEvb6LYZPXXB7Xkw&sid=5902de4b6bec7d98&spx=/#🇪🇺 🔥 Белые списки | №5
 
-vless://4e7b8cbc-2296-41f7-a4ef-1f0e02dc94e8@assets7.song69.fun:443?type=xhttp&encryption=none&security=tls&sni=assets7.song69.fun&fp=firefox&alpn=h2,http/1.1&path=/api/71455/download/&mode=packet-up#🇪🇺 🔥 Белые списки | №6
+vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@dashboard.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&sni=max.ru&fp=firefox&pbk=ccdBAycqLhnjCS8aw7trcVfUjSyc5LcsaF6G89kTyH8&sid=01521d779cd618b4&spx=/#🇪🇺 🔥 Белые списки | №6
 
-vless://4e7b8cbc-2296-41f7-a4ef-1f0e02dc94e8@188.72.112.1:443?type=xhttp&encryption=none&security=tls&sni=fastpoldown.figmadownloader.study&fp=edge&alpn=h2,http/1.1&path=/api/12805/download/&mode=packet-up#🇪🇺 🔥 Белые списки | №7
-
-vless://4e7b8cbc-2296-41f7-a4ef-1f0e02dc94e8@188.72.112.1:443?type=xhttp&encryption=none&security=tls&sni=apifasteddow.figmadownloader.study&fp=edge&alpn=h2,http/1.1&path=/api/15589/download/&mode=packet-up#🇪🇺 🔥 Белые списки | №8
-
-vless://4e7b8cbc-2296-41f7-a4ef-1f0e02dc94e8@188.72.112.1:443?type=xhttp&encryption=none&security=tls&sni=cdnfilerecept.figmadownloader.study&fp=edge&alpn=h2,http/1.1&path=/api/16022/download/&mode=packet-up#🇪🇺 🔥 Белые списки | №9
-
-vless://4e7b8cbc-2296-41f7-a4ef-1f0e02dc94e8@assets5.song69.fun:443?type=xhttp&encryption=none&security=tls&sni=assets5.song69.fun&fp=firefox&alpn=h2,http/1.1&path=/api/37219/download/&mode=packet-up#🇪🇺 🔥 Белые списки | №10
-
-vless://4e7b8cbc-2296-41f7-a4ef-1f0e02dc94e8@assets6.song69.fun:443?type=xhttp&encryption=none&security=tls&sni=assets6.song69.fun&fp=firefox&alpn=h2,http/1.1&path=/api/48806/download/&mode=packet-up#🇪🇺 🔥 Белые списки | №11
+vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@dashboard.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&sni=sun9-37.userapi.com&fp=firefox&pbk=Sk_0Aj525s2X0HSoqyhqtK8c_dh8-SVcey77VFIsEzI&sid=ad45c6f827a21dea&spx=/#🇪🇺 🔥 Белые списки | №7
