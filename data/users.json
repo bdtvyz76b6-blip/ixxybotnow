@@ -1764,7 +1764,7 @@
     "subs": {
       "supra": {
         "started_at": "2026-12-10T15:12:39.933565+00:00",
-        "expires_at": "2032-12-10T15:12:39.933534+00:00"
+        "expires_at": "2033-12-10T15:12:39.933534+00:00"
       }
     },
     "sub_token": "ABRfzZlNUtXnChiz",
@@ -1831,7 +1831,7 @@
     ],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 7,
+    "purchases_count": 8,
     "username": "ilyxx0",
     "first_name": "илья",
     "themes": [
