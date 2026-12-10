@@ -1705,7 +1705,8 @@
     "themes": [
       "ultraviolet"
     ],
-    "theme": "ultraviolet"
+    "theme": "ultraviolet",
+    "banned": true
   },
   "392646766": {
     "id": 392646766,
