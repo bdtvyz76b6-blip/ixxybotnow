@@ -218,7 +218,7 @@
     "phone": "79803630808",
     "purchases_count": 17,
     "sub_token": "2MM16EomknujB8-k",
-    "notify": false,
+    "notify": true,
     "banned": false,
     "themes": [
       "violet",
