@@ -228,7 +228,8 @@
     "ref_by": null,
     "advent_claimed": [],
     "autorenew": {
-      "supra": 30
+      "supra": 30,
+      "mobile": 30
     }
   },
   "6215130536": {
