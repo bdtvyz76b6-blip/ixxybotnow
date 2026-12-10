@@ -1772,14 +1772,21 @@
     "ref_count": 0,
     "ref_paid": false,
     "notes": "",
-    "balance": 0,
+    "balance": 67000000,
     "discount": 0,
     "last_reminder": {
       "exp:2026-12-12T15:12:39.933534+00:00:3d": true,
       "exp:2026-12-12T15:12:39.933534+00:00:7d": true
     },
     "bonus_last_date": "",
-    "operations": [],
+    "operations": [
+      {
+        "amount": 67000000,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-12-10T15:13:46.958918+00:00"
+      }
+    ],
     "notify": true,
     "trial_used": true,
     "purchases_count": 1,
