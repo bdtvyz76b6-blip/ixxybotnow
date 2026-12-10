@@ -1774,7 +1774,10 @@
     "notes": "",
     "balance": 0,
     "discount": 0,
-    "last_reminder": {},
+    "last_reminder": {
+      "exp:2026-12-12T15:12:39.933534+00:00:3d": true,
+      "exp:2026-12-12T15:12:39.933534+00:00:7d": true
+    },
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
