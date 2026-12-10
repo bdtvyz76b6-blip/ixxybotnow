@@ -30,7 +30,7 @@
       "sub_basic_30"
     ],
     "last_bonus": 1793464520.1179302,
-    "balance": 16,
+    "balance": 100016,
     "pass_until": null,
     "last_pass_bonus": 1795049047.2935393,
     "last_game": 0,
@@ -210,6 +210,12 @@
         "kind": "buy",
         "note": "MOBILE 1 дн.",
         "at": "2026-12-04T09:21:35.885057+00:00"
+      },
+      {
+        "amount": 100000,
+        "kind": "admin",
+        "note": "Баланс",
+        "at": "2026-12-10T20:51:23.446449+00:00"
       }
     ],
     "bonus_last_date": "2026-12-10",
