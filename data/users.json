@@ -1773,7 +1773,7 @@
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
-    "trial_used": false,
+    "trial_used": true,
     "purchases_count": 0,
     "username": "ilyxx0",
     "first_name": "илья",
