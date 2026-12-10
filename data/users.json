@@ -1772,7 +1772,7 @@
     "ref_count": 0,
     "ref_paid": false,
     "notes": "",
-    "balance": 66993600,
+    "balance": 66992800,
     "discount": 0,
     "last_reminder": {
       "exp:2026-12-12T15:12:39.933534+00:00:3d": true,
@@ -1834,6 +1834,12 @@
         "kind": "buy",
         "note": "Подарок SUPRA 365 дн.",
         "at": "2026-12-10T15:15:06.891283+00:00"
+      },
+      {
+        "amount": -800,
+        "kind": "buy",
+        "note": "SUPRA 365 дн.",
+        "at": "2026-12-10T15:15:59.403913+00:00"
       }
     ],
     "notify": true,
