@@ -30,11 +30,11 @@
       "sub_basic_30"
     ],
     "last_bonus": 1793464520.1179302,
-    "balance": 99192,
+    "balance": 98924,
     "pass_until": null,
     "last_pass_bonus": 1795049047.2935393,
     "last_game": 0,
-    "discount": 31,
+    "discount": 0,
     "ref_count": 1,
     "theme": "obsidian",
     "streak": 5,
@@ -223,6 +223,12 @@
         "kind": "buy",
         "note": "SUPRA · 365 дней",
         "at": "2026-12-10T20:51:41.055860+00:00"
+      },
+      {
+        "amount": -268,
+        "kind": "buy",
+        "note": "BASIC · 180 дней",
+        "at": "2026-12-10T22:55:48.775586+00:00"
       }
     ],
     "bonus_last_date": "2026-12-10",
