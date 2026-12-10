@@ -2022,7 +2022,9 @@
     "notes": "",
     "balance": 0,
     "discount": 0,
-    "last_reminder": {},
+    "last_reminder": {
+      "rand_ping": "2026-12-10T22:43:04.977798+00:00"
+    },
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
