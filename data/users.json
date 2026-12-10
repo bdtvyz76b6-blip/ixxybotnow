@@ -1772,7 +1772,7 @@
     "ref_count": 0,
     "ref_paid": false,
     "notes": "",
-    "balance": 88800,
+    "balance": 850,
     "discount": 0,
     "last_reminder": {
       "exp:2026-12-12T15:12:39.933534+00:00:3d": true,
@@ -1876,6 +1876,12 @@
         "kind": "admin",
         "note": "Корректировка",
         "at": "2026-12-10T15:17:47.142987+00:00"
+      },
+      {
+        "amount": -87950,
+        "kind": "admin",
+        "note": "Корректировка",
+        "at": "2026-12-10T15:18:22.067268+00:00"
       }
     ],
     "notify": true,
