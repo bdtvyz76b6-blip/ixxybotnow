@@ -229,7 +229,8 @@
     "advent_claimed": [],
     "autorenew": {
       "supra": 30,
-      "mobile": 30
+      "mobile": 30,
+      "basic": 30
     }
   },
   "6215130536": {
