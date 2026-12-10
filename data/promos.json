@@ -73,5 +73,14 @@
       6312016802
     ],
     "gift": true
+  },
+  {
+    "code": "GIFT-E137DC",
+    "type": "days",
+    "value": 365,
+    "tariff": "supra",
+    "max_uses": 1,
+    "used_by": [],
+    "gift": true
   }
 ]
