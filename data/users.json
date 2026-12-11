@@ -30,11 +30,11 @@
       "sub_basic_30"
     ],
     "last_bonus": 1793464520.1179302,
-    "balance": 97894,
+    "balance": 97049,
     "pass_until": null,
     "last_pass_bonus": 1795049047.2935393,
     "last_game": 0,
-    "discount": 18,
+    "discount": 0,
     "ref_count": 1,
     "theme": "obsidian",
     "streak": 5,
@@ -50,14 +50,6 @@
     "last_balance_shown": 0,
     "ref_paid": false,
     "operations": [
-      {
-        "type": "admin",
-        "amount": -151,
-        "desc": "Списание администратора",
-        "at": "2026-11-21T21:46:39.199742+00:00",
-        "kind": "",
-        "note": ""
-      },
       {
         "type": "cashback",
         "amount": 1,
@@ -235,6 +227,12 @@
         "kind": "buy",
         "note": "SUPRA · 365 дней",
         "at": "2026-12-11T18:13:42.083986+00:00"
+      },
+      {
+        "amount": -845,
+        "kind": "buy",
+        "note": "SUPRA · 365 дней",
+        "at": "2026-12-11T18:32:32.919508+00:00"
       }
     ],
     "bonus_last_date": "2026-12-10",
