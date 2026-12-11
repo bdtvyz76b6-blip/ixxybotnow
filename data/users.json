@@ -1123,13 +1123,20 @@
     "coins": 100,
     "last_bonus": 0,
     "last_game": 0,
-    "balance": 9,
+    "balance": 109,
     "pass_until": null,
     "last_pass_bonus": 0,
     "inventory": [],
     "username": "O_O_ki",
     "first_name": "Kostik",
-    "operations": [],
+    "operations": [
+      {
+        "amount": 100,
+        "kind": "bonus",
+        "note": "Бонус дня",
+        "at": "2026-12-11T19:12:38.331214+00:00"
+      }
+    ],
     "themes": [
       "violet"
     ],
@@ -1137,7 +1144,7 @@
     "sub_token": "Ogc-EGbcN4h4gH22",
     "notify": true,
     "discount": 25,
-    "bonus_last_date": "2026-11-28",
+    "bonus_last_date": "2026-12-11",
     "ref_paid": false,
     "last_reminder": {
       "rand_ping": "2026-12-11T18:53:45.531644+00:00"
