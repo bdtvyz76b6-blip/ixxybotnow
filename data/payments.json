@@ -721,5 +721,21 @@
     "activated": false,
     "created_at": "2026-12-10T22:47:35.915244+00:00",
     "paid_at": null
+  },
+  {
+    "payment_id": "01a2634c-1284-73d2-8d65-4de3ade410b6",
+    "user_id": 5787533902,
+    "kind": "topup",
+    "item_type": "topup",
+    "item_id": null,
+    "days": 0,
+    "amount_rub": 300,
+    "discount_pct": 0,
+    "order_id": null,
+    "method": "sbp",
+    "status": "pending",
+    "activated": false,
+    "created_at": "2026-12-11T04:10:59.667746+00:00",
+    "paid_at": null
   }
 ]
