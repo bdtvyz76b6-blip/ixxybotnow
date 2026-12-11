@@ -683,7 +683,7 @@
   "5787533902": {
     "id": 5787533902,
     "username": "mogmil",
-    "first_name": "￴￴милка",
+    "first_name": "милка",
     "created_at": "2026-09-30T14:27:39.969693+00:00",
     "subs": {},
     "trial_used": false,
@@ -715,7 +715,8 @@
     "bonus_last_date": "",
     "notify": true,
     "purchases_count": 0,
-    "advent_claimed": []
+    "advent_claimed": [],
+    "autorenew": {}
   },
   "5880870738": {
     "id": 5880870738,
