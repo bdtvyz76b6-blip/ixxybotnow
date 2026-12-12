@@ -2089,6 +2089,10 @@
       "basic": {
         "started_at": "2026-12-12T05:58:08.991287+00:00",
         "expires_at": "2026-12-12T08:45:23.916649+00:00"
+      },
+      "supra": {
+        "started_at": "2026-12-12T08:45:34.712255+00:00",
+        "expires_at": "2026-12-22T08:45:34.712238+00:00"
       }
     },
     "sub_token": "oPP_50Qtvq7zTm-U",
@@ -2106,7 +2110,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 1,
+    "purchases_count": 2,
     "username": "lekaa_O",
     "first_name": "ℓ",
     "autorenew": {}
