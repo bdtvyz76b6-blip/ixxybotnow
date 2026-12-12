@@ -2150,5 +2150,26 @@
     "username": "tt_fr2g",
     "first_name": "emir",
     "autorenew": {}
+  },
+  "6672445770": {
+    "id": 6672445770,
+    "created_at": "2026-12-12T16:16:47.560730+00:00",
+    "subs": {},
+    "sub_token": "sbH0SRbf8Ie8fneR",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "radik_gnomchik",
+    "first_name": "Радик",
+    "autorenew": {}
   }
 }
