@@ -2097,9 +2097,10 @@
     "ref_paid": false,
     "notes": "",
     "balance": 0,
-    "discount": 0,
+    "discount": 15,
     "last_reminder": {
-      "thanks": "2026-12-12T05:58:46.808861+00:00"
+      "thanks": "2026-12-12T05:58:46.808861+00:00",
+      "rand_ping": "2026-12-12T08:43:58.245443+00:00"
     },
     "bonus_last_date": "",
     "operations": [],
