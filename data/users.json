@@ -1995,11 +1995,12 @@
     "trial_used": true,
     "purchases_count": 16,
     "username": "ilyxx0",
-    "first_name": "илья",
+    "first_name": "илюха",
     "themes": [
       "ultraviolet"
     ],
-    "theme": "ultraviolet"
+    "theme": "ultraviolet",
+    "autorenew": {}
   },
   "8480659562": {
     "id": 8480659562,
