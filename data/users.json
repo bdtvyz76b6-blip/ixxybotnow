@@ -2574,7 +2574,12 @@
   "2114000538": {
     "id": 2114000538,
     "created_at": "2026-12-13T19:22:57.988454+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-13T19:23:43.705689+00:00",
+        "expires_at": "2026-12-23T19:23:43.705668+00:00"
+      }
+    },
     "sub_token": "cJWxwwhFEY3L2ZWg",
     "ref_by": null,
     "ref_count": 0,
@@ -2587,7 +2592,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "Firdzzy",
     "first_name": "Firdzzy",
     "autorenew": {}
