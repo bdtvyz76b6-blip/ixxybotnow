@@ -2402,7 +2402,12 @@
   "5320928927": {
     "id": 5320928927,
     "created_at": "2026-12-13T15:23:50.228362+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-13T15:24:15.445249+00:00",
+        "expires_at": "2026-12-23T15:24:15.445228+00:00"
+      }
+    },
     "sub_token": "WDR4GniODP78AjUq",
     "ref_by": null,
     "ref_count": 0,
@@ -2415,7 +2420,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "Zepelle",
     "first_name": "Simon the digger",
     "autorenew": {}
