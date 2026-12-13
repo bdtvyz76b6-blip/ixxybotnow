@@ -321,7 +321,8 @@
     "ref_paid": false,
     "notes": "",
     "bonus_last_date": "",
-    "advent_claimed": []
+    "advent_claimed": [],
+    "autorenew": {}
   },
   "1972672627": {
     "id": 1972672627,
