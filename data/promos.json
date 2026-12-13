@@ -84,5 +84,14 @@
       6312016802
     ],
     "gift": true
+  },
+  {
+    "code": "GIFT-29061F",
+    "type": "days",
+    "value": 1,
+    "tariff": "mobile",
+    "max_uses": 1,
+    "used_by": [],
+    "gift": true
   }
 ]
