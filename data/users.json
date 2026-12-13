@@ -2458,7 +2458,12 @@
   "7031994429": {
     "id": 7031994429,
     "created_at": "2026-12-13T15:30:29.424466+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-13T15:30:52.092135+00:00",
+        "expires_at": "2026-12-23T15:30:52.092099+00:00"
+      }
+    },
     "sub_token": "pld3TjLQ9YIJSkVp",
     "ref_by": null,
     "ref_count": 0,
@@ -2471,7 +2476,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "",
     "first_name": "𝒟𝑒𝑔𝒶𝓃𝓈𝓉𝓇𝑜𝒸𝓀",
     "autorenew": {}
