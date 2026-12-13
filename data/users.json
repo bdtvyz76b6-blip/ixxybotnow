@@ -2241,7 +2241,12 @@
   "8983946351": {
     "id": 8983946351,
     "created_at": "2026-12-13T14:32:56.754418+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-13T14:33:08.972844+00:00",
+        "expires_at": "2026-12-23T14:33:08.972829+00:00"
+      }
+    },
     "sub_token": "7hY18iT7RDdbl7kX",
     "ref_by": null,
     "ref_count": 0,
@@ -2254,7 +2259,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "san2110914",
     "first_name": "kxs | mafia",
     "autorenew": {}
