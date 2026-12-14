@@ -2803,7 +2803,7 @@
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
-    "trial_used": false,
+    "trial_used": true,
     "purchases_count": 0,
     "username": "neqwerty01",
     "first_name": "NEQWERTY",
