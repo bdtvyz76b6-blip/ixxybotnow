@@ -1629,7 +1629,8 @@
     "notify": true,
     "trial_used": false,
     "purchases_count": 0,
-    "advent_claimed": []
+    "advent_claimed": [],
+    "autorenew": {}
   },
   "7220067617": {
     "id": 7220067617,
