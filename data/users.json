@@ -2857,7 +2857,12 @@
   "7248141960": {
     "id": 7248141960,
     "created_at": "2026-12-14T19:10:05.414939+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-14T19:10:44.812678+00:00",
+        "expires_at": "2026-12-24T19:10:44.812659+00:00"
+      }
+    },
     "sub_token": "A1dHzPwCFPNLNzqN",
     "ref_by": null,
     "ref_count": 0,
@@ -2870,7 +2875,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "Nebudet_tgk",
     "first_name": "RbT",
     "autorenew": {}
