@@ -2563,7 +2563,12 @@
   "6990173965": {
     "id": 6990173965,
     "created_at": "2026-12-13T18:51:12.946995+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-14T16:00:54.728856+00:00",
+        "expires_at": "2026-12-24T16:00:54.728834+00:00"
+      }
+    },
     "sub_token": "FZbFDvfjBqJxZMh_",
     "ref_by": null,
     "ref_count": 0,
@@ -2578,7 +2583,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "rayv0ne",
     "first_name": "rayvone",
     "autorenew": {}
