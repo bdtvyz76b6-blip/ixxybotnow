@@ -2853,5 +2853,26 @@
     "username": "lllllll1234567891",
     "first_name": "XXX_MANERA#",
     "autorenew": {}
+  },
+  "7248141960": {
+    "id": 7248141960,
+    "created_at": "2026-12-14T19:10:05.414939+00:00",
+    "subs": {},
+    "sub_token": "A1dHzPwCFPNLNzqN",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "Nebudet_tgk",
+    "first_name": "RbT",
+    "autorenew": {}
   }
 }
