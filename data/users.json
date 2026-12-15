@@ -3020,7 +3020,12 @@
   "5649612240": {
     "id": 5649612240,
     "created_at": "2026-12-15T12:16:09.379778+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-15T12:16:19.421669+00:00",
+        "expires_at": "2026-12-25T12:16:19.421653+00:00"
+      }
+    },
     "sub_token": "IsXJ-VEpApL_ib-8",
     "ref_by": null,
     "ref_count": 0,
@@ -3033,7 +3038,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "matros788",
     "first_name": "..نيكيتا",
     "autorenew": {}
