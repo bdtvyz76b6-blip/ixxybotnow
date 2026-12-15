@@ -2886,5 +2886,26 @@
     "username": "Nebudet_tgk",
     "first_name": "RbT",
     "autorenew": {}
+  },
+  "5946027700": {
+    "id": 5946027700,
+    "created_at": "2026-12-15T03:01:34.381874+00:00",
+    "subs": {},
+    "sub_token": "E6WWKChTUvvFhMNY",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "",
+    "first_name": "Egor",
+    "autorenew": {}
   }
 }
