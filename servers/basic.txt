@@ -2,7 +2,7 @@ vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@de-1.tsukicloud.com:443?type=tcp&en
 
 vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@de-2.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Agh8ohNfvaVR045MzCzf0ZIAr2ziN-MIrjfbmtpTnCg&sni=de-2.tsukicloud.com&sid=487df6925f1eb503&spx=%2F#🇩🇪 → Германия | Резерв
 
-hysteria2://146bf6d1-92c5-40c1-b0e1-a33590a592af@api.vishnevaya12.com:443?auth=146bf6d1-92c5-40c1-b0e1-a33590a592af&sni=api.vishnevaya12.com&alpn=h3&insecure=0#🇩🇪 → Германия | Игровой 🎮
+hysteria2://146bf6d1-92c5-40c1-b0e1-a33590a592af@api.vishnevaya12.com:443?auth=146bf6d1-92c5-40c1-b0e1-a33590a592af&sni=api.vishnevaya12.com&alpn=h3&insecure=0#🇩🇪 → Игровой 🎮
 
 vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@se.ebaniyautist.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=cZpkUIoC40g0BpnvRC_RfOZKFDQ759qADI3IrvGovig&sni=se.ebaniyautist.com&sid=ce40857c447819b2&spx=%2F#🇸🇪 → Швеция
 
@@ -32,17 +32,13 @@ vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@fr.vishnevaya12.com:2083?type=grpc&
 
 vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@it.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=KkbmlXiaguMf00lm5QkVIacAi7otsbodOolmkIbGtF0&sni=it.tsukicloud.com&sid=65af15ac46bd01ad&spx=%2F#🇮🇹 → Италия
 
-vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@ru-3.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=yLlYemRL0gbMf3a29a7kahBlGb1PkSzwuoiaVznU7SA&sni=uk.ebaniyautist.com&sid=5691e1a94f30d63e&spx=%2F#🇬🇧 → Великобритания
-
-vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@nl.tsukicloud.com:14443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=yLlYemRL0gbMf3a29a7kahBlGb1PkSzwuoiaVznU7SA&sni=uk.ebaniyautist.com&sid=5691e1a94f30d63e&spx=%2F#🇬🇧 → Великобритания | Резерв
+vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@nl.tsukicloud.com:14443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=yLlYemRL0gbMf3a29a7kahBlGb1PkSzwuoiaVznU7SA&sni=uk.ebaniyautist.com&sid=5691e1a94f30d63e&spx=%2F#🇬🇧 → Великобритания
 
 vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@tr.vishnevaya12.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=vjwwTbmOhi_Y7fPUO-qFj150rVIG5KP-jw_IgXX-404&sni=tr.vishnevaya12.com&sid=c6b3bbee0e4a12eb&spx=%2F#🇹🇷 → Турция
 
-vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@ru-3.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zy-cEjgKzdA-Ip3XZ_LTei_g3jqjoEMyf3-fqlUB-jU&sni=us.vishnevaya12.com&sid=0fd12b83113e2cdc&spx=%2F#🇺🇸 → США
+vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@nl.tsukicloud.com:15443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zy-cEjgKzdA-Ip3XZ_LTei_g3jqjoEMyf3-fqlUB-jU&sni=us.vishnevaya12.com&sid=0fd12b83113e2cdc&spx=%2F#🇺🇸 → США
 
-vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@nl.tsukicloud.com:15443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=zy-cEjgKzdA-Ip3XZ_LTei_g3jqjoEMyf3-fqlUB-jU&sni=us.vishnevaya12.com&sid=0fd12b83113e2cdc&spx=%2F#🇺🇸 → США | Резерв
-
-vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@in.ebaniyautist.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=RcNK-Df357hltj33PABvj217_EMQ4CBJWxVjGe_g1GI&sni=in.ebaniyautist.com&sid=f9d1545e7ef94c64&spx=%2F#🇮🇳 → Индия
+vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@fl.tsukicloud.com:14443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&sni=kz.tsukicloud.com&fp=firefox&pbk=JCRDQwPABZcAXkCVRKG1KmXR_RccMXu-uEHzMs2_fAA&sid=3546d6dbe98ad15d&spx=/#🇰🇿 Казахстан
 
 vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@sg.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=238G3ep-5HknZb_gYQfxDDYR_pFGfls5s2-bPiOJEQw&sni=sg.tsukicloud.com&sid=d985c6760af9bd36&spx=%2F#🇸🇬 → Сингапур
 
