@@ -3186,7 +3186,12 @@
   "5027671512": {
     "id": 5027671512,
     "created_at": "2026-12-17T08:36:14.218259+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-17T08:36:27.956065+00:00",
+        "expires_at": "2026-12-27T08:36:27.956050+00:00"
+      }
+    },
     "sub_token": "PokSCuaWIymYcrFz",
     "ref_by": null,
     "ref_count": 0,
@@ -3199,7 +3204,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "",
     "first_name": "Мелок🙉",
     "autorenew": {}
