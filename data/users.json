@@ -351,7 +351,7 @@
     "notify": true,
     "last_reminder": {
       "thanks": "2026-11-26T20:11:33.581349+00:00",
-      "rand_ping": "2026-12-15T22:52:34.406746+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "ref_by": null,
     "ref_count": 0,
@@ -525,7 +525,7 @@
     "discount": 0,
     "last_reminder": {
       "thanks": "2026-11-26T20:11:33.581349+00:00",
-      "rand_ping": "2026-12-15T22:52:34.406746+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "last_fortune": 0,
     "pass_until": null,
@@ -621,7 +621,7 @@
     "discount": 0,
     "last_reminder": {
       "thanks": "2026-11-26T20:11:33.581349+00:00",
-      "rand_ping": "2026-12-15T08:23:24.591889+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "last_fortune": 0,
     "pass_until": null,
@@ -673,7 +673,7 @@
     ],
     "last_reminder": {
       "thanks": "2026-11-26T20:11:33.581349+00:00",
-      "rand_ping": "2026-12-15T22:52:34.406746+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "sub_token": "L25ANpF_k-l3rGV_",
     "ref_by": null,
@@ -796,7 +796,7 @@
     "balance": 0,
     "discount": 18,
     "last_reminder": {
-      "rand_ping": "2026-12-14T14:52:00.946990+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "notify": true,
@@ -878,7 +878,7 @@
     "balance": 0,
     "discount": 16,
     "last_reminder": {
-      "rand_ping": "2026-12-16T13:56:31.996248+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "notify": true,
@@ -1015,7 +1015,7 @@
     "theme": "violet",
     "last_reminder": {
       "nudge": "2026-12-14T20:17:31.193198+00:00",
-      "rand_ping": "2026-12-15T22:52:34.406746+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "sub_token": "7sYAhUoG4CSc7Sqb",
     "ref_paid": false,
@@ -1370,7 +1370,7 @@
     "ref_paid": false,
     "discount": 20,
     "last_reminder": {
-      "rand_ping": "2026-12-14T22:33:59.149544+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "notify": true,
@@ -1440,7 +1440,7 @@
     ],
     "last_reminder": {
       "nudge": "2026-12-14T20:17:31.193198+00:00",
-      "rand_ping": "2026-12-16T13:56:31.996248+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "sub_token": "rOVeWddZzXnWFFh7",
     "ref_paid": false,
@@ -1519,7 +1519,7 @@
     "notify": true,
     "last_reminder": {
       "nudge": "2026-12-14T20:17:31.193198+00:00",
-      "rand_ping": "2026-12-14T14:52:00.946990+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "ref_paid": false,
     "bonus_last_date": "",
@@ -1559,7 +1559,7 @@
     ],
     "last_reminder": {
       "thanks": "2026-11-26T20:11:33.581349+00:00",
-      "rand_ping": "2026-12-14T06:57:59.633306+00:00",
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00",
       "exp:2026-12-18T16:48:21.998181+00:00:7d": true,
       "exp:2026-12-18T16:48:21.998181+00:00:3d": true
     },
@@ -1583,7 +1583,7 @@
     "discount": 0,
     "last_reminder": {
       "nudge": "2026-12-14T20:17:31.193198+00:00",
-      "rand_ping": "2026-12-15T22:52:34.406746+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "last_fortune": 0,
     "pass_until": null,
@@ -2183,7 +2183,7 @@
     "discount": 34,
     "last_reminder": {
       "thanks": "2026-12-12T16:17:32.347228+00:00",
-      "rand_ping": "2026-12-15T08:23:24.591889+00:00",
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00",
       "exp:2026-12-22T16:16:59.121773+00:00:7d": true
     },
     "bonus_last_date": "",
@@ -2210,10 +2210,10 @@
     "ref_paid": false,
     "notes": "",
     "balance": 0,
-    "discount": 16,
+    "discount": 24,
     "last_reminder": {
       "thanks": "2026-12-13T13:32:30.703955+00:00",
-      "rand_ping": "2026-12-16T13:56:31.996248+00:00",
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00",
       "exp:2026-12-23T13:32:01.921449+00:00:7d": true
     },
     "bonus_last_date": "",
@@ -2298,7 +2298,7 @@
     "discount": 0,
     "last_reminder": {
       "nudge": "2026-12-16T15:40:27.367871+00:00",
-      "rand_ping": "2026-12-16T13:56:31.996248+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "operations": [],
@@ -2327,7 +2327,7 @@
     "discount": 27,
     "last_reminder": {
       "thanks": "2026-12-13T14:45:13.243110+00:00",
-      "rand_ping": "2026-12-16T13:56:31.996248+00:00",
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00",
       "exp:2026-12-23T14:44:10.821597+00:00:7d": true
     },
     "bonus_last_date": "",
@@ -2600,11 +2600,11 @@
     "ref_paid": false,
     "notes": "",
     "balance": 0,
-    "discount": 12,
+    "discount": 27,
     "last_reminder": {
       "nudge": "2026-12-13T19:51:25.870371+00:00",
       "thanks": "2026-12-14T16:02:19.973003+00:00",
-      "rand_ping": "2026-12-14T22:33:59.149544+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "operations": [],
@@ -2633,7 +2633,7 @@
     "discount": 20,
     "last_reminder": {
       "thanks": "2026-12-13T19:25:05.042133+00:00",
-      "rand_ping": "2026-12-16T13:56:31.996248+00:00",
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00",
       "exp:2026-12-23T19:23:43.705668+00:00:7d": true
     },
     "bonus_last_date": "",
@@ -2742,7 +2742,7 @@
     "discount": 0,
     "last_reminder": {
       "nudge": "2026-12-17T05:25:53.630218+00:00",
-      "rand_ping": "2026-12-16T13:56:31.996248+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "operations": [],
@@ -2843,10 +2843,10 @@
     "ref_paid": false,
     "notes": "",
     "balance": 0,
-    "discount": 12,
+    "discount": 26,
     "last_reminder": {
       "thanks": "2026-12-14T13:50:39.215220+00:00",
-      "rand_ping": "2026-12-16T13:56:31.996248+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "operations": [],
@@ -2904,7 +2904,7 @@
     "discount": 25,
     "last_reminder": {
       "thanks": "2026-12-14T19:12:12.702173+00:00",
-      "rand_ping": "2026-12-14T22:33:59.149544+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "operations": [],
@@ -3059,10 +3059,10 @@
     "ref_paid": false,
     "notes": "",
     "balance": 0,
-    "discount": 16,
+    "discount": 24,
     "last_reminder": {
       "thanks": "2026-12-15T12:17:50.535392+00:00",
-      "rand_ping": "2026-12-15T22:52:34.406746+00:00"
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "operations": [],
@@ -3172,7 +3172,8 @@
     "balance": 0,
     "discount": 0,
     "last_reminder": {
-      "nudge": "2026-12-16T17:46:07.050713+00:00"
+      "nudge": "2026-12-16T17:46:07.050713+00:00",
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "operations": [],
@@ -3198,9 +3199,10 @@
     "ref_paid": false,
     "notes": "",
     "balance": 0,
-    "discount": 0,
+    "discount": 27,
     "last_reminder": {
-      "thanks": "2026-12-17T08:38:00.094897+00:00"
+      "thanks": "2026-12-17T08:38:00.094897+00:00",
+      "rand_ping": "2026-12-17T10:46:32.250893+00:00"
     },
     "bonus_last_date": "",
     "operations": [],
