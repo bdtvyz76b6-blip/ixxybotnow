@@ -2416,7 +2416,12 @@
   "5142302311": {
     "id": 5142302311,
     "created_at": "2026-12-13T15:23:04.719156+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-17T02:20:20.218543+00:00",
+        "expires_at": "2026-12-27T02:20:20.218530+00:00"
+      }
+    },
     "sub_token": "uAHFqnu0KuwrFH3r",
     "ref_by": null,
     "ref_count": 0,
@@ -2432,7 +2437,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "Vamrten",
     "first_name": "VAMRTEN",
     "autorenew": {}
