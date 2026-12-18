@@ -802,5 +802,21 @@
     "activated": false,
     "created_at": "2026-12-18T06:43:24.779565+00:00",
     "paid_at": null
+  },
+  {
+    "payment_id": "01a28a4c-595d-7358-b73f-3d8f766e5e79",
+    "user_id": 7537702369,
+    "kind": "sub",
+    "item_type": "supra",
+    "item_id": null,
+    "days": 365,
+    "amount_rub": 685,
+    "discount_pct": 0,
+    "order_id": null,
+    "method": "sbp",
+    "status": "pending",
+    "activated": false,
+    "created_at": "2026-12-18T17:56:29.227740+00:00",
+    "paid_at": null
   }
 ]
