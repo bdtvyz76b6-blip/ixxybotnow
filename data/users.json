@@ -2161,7 +2161,7 @@
     "balance": 0,
     "discount": 0,
     "last_reminder": {
-      "nudge": "2026-12-15T14:57:41.176950+00:00",
+      "nudge": "2026-12-18T14:57:49.202510+00:00",
       "rand_ping": "2026-12-17T15:32:24.577941+00:00"
     },
     "bonus_last_date": "",
@@ -3377,7 +3377,9 @@
     "notes": "",
     "balance": 0,
     "discount": 0,
-    "last_reminder": {},
+    "last_reminder": {
+      "nudge": "2026-12-18T14:57:49.202510+00:00"
+    },
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
