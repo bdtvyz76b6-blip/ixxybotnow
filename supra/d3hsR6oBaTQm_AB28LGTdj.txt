@@ -1,5 +1,5 @@
 #profile-title: base64:8J2QlfCdkIjwnZCB8J2QhPCdkI3wnZCE8J2QkyDCtyDwnZCS8J2Qk/CdkIDwnZCN8J2Qg/CdkIDwnZCR8J2Qgw==
-#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMDUuMDMuMjAyNyDCtyDQvtGB0YLQsNC70L7RgdGMIDc3INC00L3QtdC5
+#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMDUuMDMuMjAyNyDCtyDQvtGB0YLQsNC70L7RgdGMIDc2INC00L3QtdC5
 #profile-update-interval: 6
 vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@de-1.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=wBV9FT5zFWkUCL3YG9Q-fl96ySCt8UJd1FCE9WEpvzA&sni=de-1.tsukicloud.com&sid=9dde68a8f49b7dc0&spx=%2F#🇩🇪 → Германия | Основной
 vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@de-2.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Agh8ohNfvaVR045MzCzf0ZIAr2ziN-MIrjfbmtpTnCg&sni=de-2.tsukicloud.com&sid=487df6925f1eb503&spx=%2F#🇩🇪 → Германия | Резерв
