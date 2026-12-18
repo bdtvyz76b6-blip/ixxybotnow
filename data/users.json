@@ -1570,12 +1570,13 @@
       "exp:2026-12-18T16:48:21.998181+00:00:3d": true,
       "exp:2026-12-18T16:48:21.998181+00:00:1d": true,
       "exp:2026-12-18T16:48:21.998181+00:00:1h": true,
-      "exp:2026-12-18T16:48:21.998181+00:00:10m": true
+      "exp:2026-12-18T16:48:21.998181+00:00:10m": true,
+      "expired:2026-12-18T16:48:21.998181+00:00": true
     },
     "sub_token": "YCt8B3HwOHEcpiSM",
     "notify": true,
     "ref_paid": false,
-    "discount": 0,
+    "discount": 20,
     "bonus_last_date": "",
     "purchases_count": 0,
     "advent_claimed": []
