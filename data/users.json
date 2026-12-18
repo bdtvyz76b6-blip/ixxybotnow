@@ -3318,7 +3318,7 @@
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
-    "trial_used": false,
+    "trial_used": true,
     "purchases_count": 0,
     "username": "maks_msk7777",
     "first_name": "Maks",
