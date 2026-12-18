@@ -3340,7 +3340,12 @@
   "6767874747": {
     "id": 6767874747,
     "created_at": "2026-12-18T10:32:33.985937+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-18T10:32:44.682092+00:00",
+        "expires_at": "2026-12-28T10:32:44.682069+00:00"
+      }
+    },
     "sub_token": "UPD2KLJpF__c6OAA",
     "ref_by": null,
     "ref_count": 0,
@@ -3353,7 +3358,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "glaceir",
     "first_name": "Крендель",
     "autorenew": {}
