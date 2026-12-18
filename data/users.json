@@ -2959,7 +2959,7 @@
     "subs": {
       "supra": {
         "started_at": "2026-12-15T05:42:00.335683+00:00",
-        "expires_at": "2027-12-25T05:42:00.335670+00:00"
+        "expires_at": "2028-12-24T05:42:00.335670+00:00"
       }
     },
     "sub_token": "yGQt-K2nNDV0X_jh",
@@ -2985,7 +2985,7 @@
     ],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 2,
+    "purchases_count": 3,
     "username": "Bucher_Tee",
     "first_name": "˚𝙺𝚠𝚘𝚗 𝚃𝚊𝚎𝚔𝚓𝚞•",
     "autorenew": {}
