@@ -691,7 +691,12 @@
     "username": "mogmil",
     "first_name": "милка",
     "created_at": "2026-09-30T14:27:39.969693+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-18T06:41:43.006255+00:00",
+        "expires_at": "2026-12-28T06:41:43.006230+00:00"
+      }
+    },
     "trial_used": true,
     "coins": 0,
     "last_bonus": 0,
@@ -720,7 +725,7 @@
     "discount": 0,
     "bonus_last_date": "",
     "notify": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "advent_claimed": [],
     "autorenew": {}
   },
