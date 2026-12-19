@@ -2858,7 +2858,7 @@
     "ref_count": 0,
     "ref_paid": false,
     "notes": "",
-    "balance": 0,
+    "balance": 7,
     "discount": 26,
     "last_reminder": {
       "thanks": "2026-12-14T13:50:39.215220+00:00",
@@ -2866,7 +2866,14 @@
       "exp:2026-12-24T13:49:57.253141+00:00:7d": true
     },
     "bonus_last_date": "",
-    "operations": [],
+    "operations": [
+      {
+        "amount": 7,
+        "kind": "cashback",
+        "note": "Кэшбэк",
+        "at": "2026-12-19T22:55:46.394755+00:00"
+      }
+    ],
     "notify": true,
     "trial_used": true,
     "purchases_count": 2,
