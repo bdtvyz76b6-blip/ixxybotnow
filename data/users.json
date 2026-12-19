@@ -3064,7 +3064,8 @@
     "balance": 0,
     "discount": 0,
     "last_reminder": {
-      "nudge": "2026-12-15T10:04:19.433096+00:00"
+      "nudge": "2026-12-15T10:04:19.433096+00:00",
+      "thanks": "2026-12-19T19:52:04.949383+00:00"
     },
     "bonus_last_date": "",
     "operations": [],
@@ -3577,7 +3578,9 @@
     "notes": "",
     "balance": 0,
     "discount": 0,
-    "last_reminder": {},
+    "last_reminder": {
+      "thanks": "2026-12-19T19:52:04.949383+00:00"
+    },
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
