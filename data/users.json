@@ -2850,7 +2850,7 @@
     "subs": {
       "supra": {
         "started_at": "2026-12-14T13:49:57.253167+00:00",
-        "expires_at": "2026-12-24T13:49:57.253141+00:00"
+        "expires_at": "2027-01-23T13:49:57.253141+00:00"
       }
     },
     "sub_token": "gS9MyXYA2c5W5XRR",
@@ -2869,7 +2869,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 1,
+    "purchases_count": 2,
     "username": "neqwerty01",
     "first_name": "NEQWERTY",
     "autorenew": {}
