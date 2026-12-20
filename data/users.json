@@ -3803,7 +3803,7 @@
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
-    "trial_used": false,
+    "trial_used": true,
     "purchases_count": 0,
     "username": "Gustpopa",
     "first_name": "миша",
