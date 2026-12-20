@@ -3871,7 +3871,7 @@
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
-    "trial_used": false,
+    "trial_used": true,
     "purchases_count": 0,
     "username": "Wyxep_Z",
     "first_name": "Евгений",
