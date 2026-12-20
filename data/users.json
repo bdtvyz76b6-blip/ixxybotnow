@@ -3750,7 +3750,12 @@
   "7000860914": {
     "id": 7000860914,
     "created_at": "2026-12-20T14:17:28.269299+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-20T14:17:34.817701+00:00",
+        "expires_at": "2026-12-30T14:17:34.817686+00:00"
+      }
+    },
     "sub_token": "nTTwhYf2Nq5N7Ikl",
     "ref_by": null,
     "ref_count": 0,
@@ -3763,7 +3768,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "system_java",
     "first_name": "skeins",
     "autorenew": {}
