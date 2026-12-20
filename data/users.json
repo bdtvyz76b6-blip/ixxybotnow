@@ -3691,7 +3691,12 @@
   "8674953111": {
     "id": 8674953111,
     "created_at": "2026-12-20T11:31:58.964774+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-20T11:32:08.609850+00:00",
+        "expires_at": "2026-12-30T11:32:08.609838+00:00"
+      }
+    },
     "sub_token": "2O0C0tNtYkNSht-V",
     "ref_by": null,
     "ref_count": 0,
@@ -3704,7 +3709,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "al_akkkkk",
     "first_name": "🇧🇷",
     "autorenew": {}
