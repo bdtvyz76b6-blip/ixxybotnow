@@ -2810,7 +2810,12 @@
   "5017805701": {
     "id": 5017805701,
     "created_at": "2026-12-14T05:57:29.883484+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-20T16:07:54.509067+00:00",
+        "expires_at": "2026-12-30T16:07:54.509049+00:00"
+      }
+    },
     "sub_token": "-L4wdJ0lqjmi96oS",
     "ref_by": null,
     "ref_count": 0,
@@ -2823,7 +2828,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "G1s1gyy",
     "first_name": "Матвей",
     "autorenew": {}
