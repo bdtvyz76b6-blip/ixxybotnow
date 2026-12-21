@@ -3949,7 +3949,12 @@
   "5731002060": {
     "id": 5731002060,
     "created_at": "2026-12-21T12:51:26.752966+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-21T12:51:38.513167+00:00",
+        "expires_at": "2026-12-31T12:51:38.513154+00:00"
+      }
+    },
     "sub_token": "3Y9YCNBkUE5wu-Li",
     "ref_by": null,
     "ref_count": 0,
@@ -3962,7 +3967,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "Asokie",
     "first_name": "Mei mei",
     "autorenew": {}
