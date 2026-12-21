@@ -2340,7 +2340,7 @@
     "subs": {
       "supra": {
         "started_at": "2026-12-13T14:44:10.821610+00:00",
-        "expires_at": "2026-12-23T14:44:10.821597+00:00"
+        "expires_at": "2027-01-22T14:44:10.821597+00:00"
       }
     },
     "sub_token": "F67u0nnltXApnudc",
@@ -2360,7 +2360,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 1,
+    "purchases_count": 2,
     "username": "bisertanj",
     "first_name": "Татьяний𓆝 𓆟 𓆞",
     "autorenew": {}
