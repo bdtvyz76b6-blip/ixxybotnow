@@ -4050,7 +4050,12 @@
   "6795997823": {
     "id": 6795997823,
     "created_at": "2026-12-21T19:35:06.833200+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-21T19:35:29.373516+00:00",
+        "expires_at": "2026-12-31T19:35:29.373496+00:00"
+      }
+    },
     "sub_token": "Xt1Rqxj-Ch0MKsVU",
     "ref_by": null,
     "ref_count": 0,
@@ -4063,7 +4068,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "Rip_cotik",
     "first_name": ".",
     "autorenew": {}
