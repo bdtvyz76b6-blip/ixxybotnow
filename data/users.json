@@ -3962,7 +3962,9 @@
     "notes": "",
     "balance": 0,
     "discount": 0,
-    "last_reminder": {},
+    "last_reminder": {
+      "thanks": "2026-12-21T12:53:02.835845+00:00"
+    },
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
