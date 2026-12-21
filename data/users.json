@@ -3921,7 +3921,12 @@
   "9193973540": {
     "id": 9193973540,
     "created_at": "2026-12-21T11:26:09.420580+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-21T11:26:15.410289+00:00",
+        "expires_at": "2026-12-31T11:26:15.410276+00:00"
+      }
+    },
     "sub_token": "xpGxE6uMUxvJfGQD",
     "ref_by": null,
     "ref_count": 0,
@@ -3934,7 +3939,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "Arcada11",
     "first_name": "Fuck",
     "autorenew": {}
