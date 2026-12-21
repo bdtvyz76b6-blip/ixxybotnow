@@ -863,9 +863,9 @@
     "discount_pct": 27,
     "order_id": null,
     "method": "sbp",
-    "status": "pending",
-    "activated": false,
+    "status": "paid",
+    "activated": true,
     "created_at": "2026-12-21T18:03:38.588695+00:00",
-    "paid_at": null
+    "paid_at": "2026-12-21T18:04:51.400452+00:00"
   }
 ]
