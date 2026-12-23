@@ -119,5 +119,14 @@
     "max_uses": 1,
     "used_by": [],
     "gift": true
+  },
+  {
+    "code": "GIFT-B708B0",
+    "type": "days",
+    "value": 1,
+    "tariff": "mobile",
+    "max_uses": 1,
+    "used_by": [],
+    "gift": true
   }
 ]
