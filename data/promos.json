@@ -110,5 +110,14 @@
     "max_uses": 1,
     "used_by": [],
     "gift": true
+  },
+  {
+    "code": "GIFT-C17152",
+    "type": "days",
+    "value": 1,
+    "tariff": "mobile",
+    "max_uses": 1,
+    "used_by": [],
+    "gift": true
   }
 ]
