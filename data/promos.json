@@ -101,5 +101,14 @@
     "tariff": "basic",
     "max_uses": 50,
     "used_by": []
+  },
+  {
+    "code": "GIFT-A7CD78",
+    "type": "days",
+    "value": 1,
+    "tariff": "mobile",
+    "max_uses": 1,
+    "used_by": [],
+    "gift": true
   }
 ]
