@@ -899,5 +899,22 @@
     "activated": false,
     "created_at": "2026-12-23T19:54:30.238289+00:00",
     "paid_at": null
+  },
+  {
+    "payment_id": "st_ec934f70a84f4258bad69839f1b20e0b",
+    "user_id": 6312016802,
+    "kind": "sub",
+    "item_type": "supra",
+    "item_id": null,
+    "days": 300000,
+    "amount_rub": 881096,
+    "discount_pct": 20,
+    "order_id": null,
+    "method": "stars",
+    "stars": 550685,
+    "status": "stars_wait",
+    "activated": false,
+    "created_at": "2026-12-23T20:58:14.553986+00:00",
+    "paid_at": null
   }
 ]
