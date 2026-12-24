@@ -4557,5 +4557,26 @@
     "username": "juzutu",
     "first_name": ".",
     "autorenew": {}
+  },
+  "6769220256": {
+    "id": 6769220256,
+    "created_at": "2026-12-24T21:21:50.866109+00:00",
+    "subs": {},
+    "sub_token": "v39q1ToUSJRDCrU4",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "xlmmortal",
+    "first_name": "Ílya",
+    "autorenew": {}
   }
 }
