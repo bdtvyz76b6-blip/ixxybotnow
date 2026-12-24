@@ -128,5 +128,14 @@
     "max_uses": 1,
     "used_by": [],
     "gift": true
+  },
+  {
+    "code": "GIFT-8ACE2C",
+    "type": "days",
+    "value": 1,
+    "tariff": "basic",
+    "max_uses": 1,
+    "used_by": [],
+    "gift": true
   }
 ]
