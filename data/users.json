@@ -4514,5 +4514,26 @@
     "first_name": "R",
     "autorenew": {},
     "guest_ym": "2026-12"
+  },
+  "7899688906": {
+    "id": 7899688906,
+    "created_at": "2026-12-24T12:10:31.800573+00:00",
+    "subs": {},
+    "sub_token": "0b9F5zzDcZQwrxtA",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "juzutu",
+    "first_name": ".",
+    "autorenew": {}
   }
 }
