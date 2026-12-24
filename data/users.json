@@ -4561,7 +4561,12 @@
   "6769220256": {
     "id": 6769220256,
     "created_at": "2026-12-24T21:21:50.866109+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-24T21:22:11.221629+00:00",
+        "expires_at": "2027-01-03T21:22:11.221610+00:00"
+      }
+    },
     "sub_token": "v39q1ToUSJRDCrU4",
     "ref_by": null,
     "ref_count": 0,
@@ -4574,7 +4579,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "xlmmortal",
     "first_name": "Ílya",
     "autorenew": {}
