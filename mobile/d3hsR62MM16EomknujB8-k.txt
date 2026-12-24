@@ -1,5 +1,5 @@
 #profile-title: base64:8J2QlfCdkIjwnZCB8J2QhPCdkI3wnZCE8J2QkyDCtyDwnZCW8J2Qh/CdkIjwnZCT8J2QhA==
-#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMjcuMTIuMjAyNyDCtyDQvtGB0YLQsNC70L7RgdGMIDM3NCDQtNC90Y8=
+#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMjcuMTIuMjAyNyDCtyDQvtGB0YLQsNC70L7RgdGMIDM2OCDQtNC90LXQuQ==
 #profile-update-interval: 6
 vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@dashboard.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&sni=max.ru&fp=firefox&pbk=ccdBAycqLhnjCS8aw7trcVfUjSyc5LcsaF6G89kTyH8&sid=01521d779cd618b4&spx=/#🇪🇺 🔥 Белые списки | №1
 vless://146bf6d1-92c5-40c1-b0e1-a33590a592af@dashboard.tsukicloud.com:443?type=tcp&encryption=none&security=reality&flow=xtls-rprx-vision&sni=sun9-37.userapi.com&fp=firefox&pbk=Sk_0Aj525s2X0HSoqyhqtK8c_dh8-SVcey77VFIsEzI&sid=ad45c6f827a21dea&spx=/#🇪🇺 🔥 Белые списки | №2
