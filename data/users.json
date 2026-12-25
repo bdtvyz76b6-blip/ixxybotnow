@@ -4596,5 +4596,26 @@
     "first_name": "Ílya",
     "autorenew": {},
     "guest_ym": "2026-12"
+  },
+  "5041558860": {
+    "id": 5041558860,
+    "created_at": "2026-12-25T10:01:34.900705+00:00",
+    "subs": {},
+    "sub_token": "t29oPRWuzULdB6Lv",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "AUGKUL",
+    "first_name": "AUG",
+    "autorenew": {}
   }
 }
