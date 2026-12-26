@@ -4807,7 +4807,12 @@
   "7975851426": {
     "id": 7975851426,
     "created_at": "2026-12-26T18:56:22.885680+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-26T18:56:28.551310+00:00",
+        "expires_at": "2027-01-05T18:56:28.551292+00:00"
+      }
+    },
     "sub_token": "l2gxhnrZvXmRar28",
     "ref_by": null,
     "ref_count": 0,
@@ -4820,7 +4825,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "",
     "first_name": "дашутка",
     "autorenew": {}
