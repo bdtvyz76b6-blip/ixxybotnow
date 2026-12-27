@@ -259,7 +259,7 @@
     "subs": {
       "supra": {
         "started_at": "2026-09-25T09:12:05.588431+00:00",
-        "expires_at": "2035-11-23T07:22:57.989569+00:00"
+        "expires_at": "2036-11-22T07:22:57.989569+00:00"
       }
     },
     "trial_used": true,
@@ -352,7 +352,7 @@
     ],
     "sub_token": "03a2NSAQLUJ6HKJx",
     "notify": true,
-    "purchases_count": 9,
+    "purchases_count": 10,
     "discount": 0,
     "themes": [
       "violet"
