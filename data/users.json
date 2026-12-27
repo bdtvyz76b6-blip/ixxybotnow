@@ -5043,5 +5043,26 @@
     "first_name": "🤷",
     "autorenew": {},
     "guest_ym": "2026-12"
+  },
+  "6887538122": {
+    "id": 6887538122,
+    "created_at": "2026-12-27T09:49:58.650238+00:00",
+    "subs": {},
+    "sub_token": "a0cJMHJsin2f6CWI",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "MILASOKOL79",
+    "first_name": "Мила",
+    "autorenew": {}
   }
 }
