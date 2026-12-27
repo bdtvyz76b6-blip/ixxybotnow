@@ -268,7 +268,7 @@
     "coins": 0,
     "last_bonus": 0,
     "last_game": 0,
-    "balance": 1197600,
+    "balance": 1196635,
     "pass_until": null,
     "last_pass_bonus": 0,
     "inventory": [],
@@ -300,12 +300,18 @@
         "kind": "buy",
         "note": "SUPRA 365 дн.",
         "at": "2026-11-25T10:33:27.721353+00:00"
+      },
+      {
+        "amount": -965,
+        "kind": "buy",
+        "note": "𝐒𝐓𝐀𝐍𝐃𝐀𝐑𝐃 · 365 дней",
+        "at": "2026-12-27T06:59:40.942122+00:00"
       }
     ],
     "sub_token": "03a2NSAQLUJ6HKJx",
     "notify": true,
     "purchases_count": 4,
-    "discount": 28,
+    "discount": 0,
     "themes": [
       "violet"
     ],
