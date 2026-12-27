@@ -268,7 +268,7 @@
     "coins": 0,
     "last_bonus": 0,
     "last_game": 0,
-    "balance": 1169835,
+    "balance": 1168495,
     "pass_until": null,
     "last_pass_bonus": 0,
     "inventory": [],
@@ -426,6 +426,12 @@
         "kind": "buy",
         "note": "𝐒𝐓𝐀𝐍𝐃𝐀𝐑𝐃 · 365 дней",
         "at": "2026-12-27T07:01:58.018657+00:00"
+      },
+      {
+        "amount": -1340,
+        "kind": "buy",
+        "note": "𝐒𝐓𝐀𝐍𝐃𝐀𝐑𝐃 · 365 дней",
+        "at": "2026-12-27T07:01:59.770484+00:00"
       }
     ],
     "sub_token": "03a2NSAQLUJ6HKJx",
