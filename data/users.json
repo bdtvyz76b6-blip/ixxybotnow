@@ -5289,7 +5289,9 @@
     "notes": "",
     "balance": 0,
     "discount": 0,
-    "last_reminder": {},
+    "last_reminder": {
+      "thanks": "2026-12-28T19:56:58.659834+00:00"
+    },
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
@@ -5315,7 +5317,9 @@
     "notes": "",
     "balance": 0,
     "discount": 0,
-    "last_reminder": {},
+    "last_reminder": {
+      "thanks": "2026-12-28T19:56:58.659834+00:00"
+    },
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
