@@ -5225,7 +5225,12 @@
   "8467053543": {
     "id": 8467053543,
     "created_at": "2026-12-28T18:41:05.670334+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-28T18:41:43.635291+00:00",
+        "expires_at": "2027-01-07T18:41:43.635264+00:00"
+      }
+    },
     "sub_token": "rQ0d4J7Px3spOQCL",
     "ref_by": null,
     "ref_count": 0,
@@ -5238,7 +5243,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "ivanonu",
     "first_name": "Ivan",
     "autorenew": {}
