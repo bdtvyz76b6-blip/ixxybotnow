@@ -5094,7 +5094,12 @@
   "6648083307": {
     "id": 6648083307,
     "created_at": "2026-12-28T00:06:37.844444+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-28T00:06:43.749703+00:00",
+        "expires_at": "2027-01-07T00:06:43.749691+00:00"
+      }
+    },
     "sub_token": "v4xbllnmHu0SvBcl",
     "ref_by": null,
     "ref_count": 0,
@@ -5107,7 +5112,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "Kffjfm",
     "first_name": "أحمد",
     "autorenew": {}
