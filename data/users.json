@@ -5473,5 +5473,26 @@
     "username": "Kz3ro",
     "first_name": "xKzeroixw",
     "autorenew": {}
+  },
+  "1249448290": {
+    "id": 1249448290,
+    "created_at": "2026-12-30T18:01:16.174604+00:00",
+    "subs": {},
+    "sub_token": "OsDIFwJrB2-0D3mY",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "toxic228337",
+    "first_name": "你想要什么",
+    "autorenew": {}
   }
 }
