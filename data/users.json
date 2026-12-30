@@ -5562,7 +5562,12 @@
   "7889388177": {
     "id": 7889388177,
     "created_at": "2026-12-30T20:11:48.914116+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-30T20:12:06.162563+00:00",
+        "expires_at": "2027-01-09T20:12:06.162544+00:00"
+      }
+    },
     "sub_token": "yCnORCQaeihKSJgs",
     "ref_by": null,
     "ref_count": 0,
@@ -5575,7 +5580,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "x_X_x_Game_Not_Over_x_X_x",
     "first_name": "​◤ 𝟡𝕀_𝟛𝕁𝕝𝕠𝕦_𝕟𝕒𝕡𝕖ℍ𝕓 ◢",
     "autorenew": {}
