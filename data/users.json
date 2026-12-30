@@ -5412,7 +5412,12 @@
   "8004123921": {
     "id": 8004123921,
     "created_at": "2026-12-30T15:37:17.070478+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-30T15:38:19.775705+00:00",
+        "expires_at": "2027-01-09T15:38:19.775692+00:00"
+      }
+    },
     "sub_token": "vhY-C_HZ8dh4YcGv",
     "ref_by": null,
     "ref_count": 0,
@@ -5425,7 +5430,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "",
     "first_name": "anx",
     "autorenew": {}
