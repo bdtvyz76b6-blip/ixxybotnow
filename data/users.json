@@ -826,7 +826,8 @@
     "bonus_last_date": "",
     "notify": true,
     "purchases_count": 0,
-    "advent_claimed": []
+    "advent_claimed": [],
+    "autorenew": {}
   },
   "5787533902": {
     "id": 5787533902,
