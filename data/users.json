@@ -5533,7 +5533,12 @@
   "8964563067": {
     "id": 8964563067,
     "created_at": "2026-12-30T19:29:23.138692+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-30T19:29:29.829310+00:00",
+        "expires_at": "2027-01-09T19:29:29.829273+00:00"
+      }
+    },
     "sub_token": "nVjlHqUeg3OlvnH3",
     "ref_by": null,
     "ref_count": 0,
@@ -5546,7 +5551,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "betmenvpnsupport",
     "first_name": "Betmen",
     "autorenew": {}
