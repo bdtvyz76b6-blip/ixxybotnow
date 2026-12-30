@@ -5406,6 +5406,7 @@
     "purchases_count": 1,
     "username": "df87asd909asd7fgeed",
     "first_name": "seen this angel",
-    "autorenew": {}
+    "autorenew": {},
+    "banned": true
   }
 }
