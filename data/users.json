@@ -5395,7 +5395,9 @@
     "notes": "",
     "balance": 0,
     "discount": 0,
-    "last_reminder": {},
+    "last_reminder": {
+      "expired:2026-12-30T14:46:10.036775+00:00": true
+    },
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
