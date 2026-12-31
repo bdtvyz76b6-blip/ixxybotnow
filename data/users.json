@@ -3060,8 +3060,8 @@
     "ref_count": 0,
     "ref_paid": false,
     "notes": "",
-    "balance": 100,
-    "discount": 29,
+    "balance": 0,
+    "discount": 0,
     "last_reminder": {
       "thanks": "2026-12-20T16:09:04.829767+00:00",
       "rand_ping": "2026-12-25T06:03:02.899938+00:00",
@@ -3079,6 +3079,12 @@
         "kind": "bonus",
         "note": "Промокод HNEWYEAR27",
         "at": "2026-12-31T14:16:05.542984+00:00"
+      },
+      {
+        "amount": -100,
+        "kind": "buy",
+        "note": "𝐄𝐂𝐎 · 45 дней",
+        "at": "2026-12-31T14:16:55.056353+00:00"
       }
     ],
     "notify": true,
