@@ -162,6 +162,8 @@
     "value": 100,
     "tariff": "basic",
     "max_uses": 1000,
-    "used_by": []
+    "used_by": [
+      6312016802
+    ]
   }
 ]
