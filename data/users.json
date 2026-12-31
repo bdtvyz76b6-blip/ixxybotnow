@@ -30,7 +30,7 @@
       "sub_basic_30"
     ],
     "last_bonus": 1793464520.1179302,
-    "balance": 96954,
+    "balance": 97054,
     "pass_until": null,
     "last_pass_bonus": 1795049047.2935393,
     "last_game": 0,
@@ -50,12 +50,6 @@
     "last_balance_shown": 0,
     "ref_paid": false,
     "operations": [
-      {
-        "amount": 1,
-        "kind": "cashback",
-        "note": "Кэшбэк",
-        "at": "2026-11-25T06:35:31.035978+00:00"
-      },
       {
         "amount": 50,
         "kind": "bonus",
@@ -229,6 +223,12 @@
         "kind": "bonus",
         "note": "Ежедневный бонус",
         "at": "2026-12-23T20:11:53.173992+00:00"
+      },
+      {
+        "amount": 100,
+        "kind": "bonus",
+        "note": "Промокод HNEWYEAR27",
+        "at": "2026-12-31T12:14:45.780774+00:00"
       }
     ],
     "bonus_last_date": "2026-12-23",
