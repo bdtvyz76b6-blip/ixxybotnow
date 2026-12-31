@@ -1,5 +1,5 @@
 #profile-title: base64:8J2QlfCdkIjwnZCB8J2QhPCdkI3wnZCE8J2QkyDCtyDwnZCW8J2Qh/CdkIjwnZCT8J2QhA==
-#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMjcuMTIuMjAyNyDCtyDQvtGB0YLQsNC70L7RgdGMIDM2MiDQtNC90Y8=
+#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMjcuMTIuMjAyNyDCtyDQvtGB0YLQsNC70L7RgdGMIDM2MSDQtNC10L3RjA==
 #profile-update-interval: 6
 vless://a97483ff-6e5d-4f32-8429-6920347f6d38@buffer.play.stream-stars.org:443?encryption=none&security=tls&type=ws&host=buffer.play.stream-stars.org&path=%2Fgateway%2Fv1%2Fws%2F0ade44d8423d2a84c114ab99eff0a3f8&fp=firefox&alpn=http%2F1.1#🇸🇴 → Мобильная сеть | №27
 vless://a97483ff-6e5d-4f32-8429-6920347f6d38@geo.start.re-all.app:443?encryption=none&security=tls&type=ws&host=geo.start.re-all.app&path=%2Fgateway%2Fv1%2Fws%2Fd8a5b3bc9fe46e55429f8424aaec468c&fp=firefox&alpn=http%2F1.1#🇸🇴 → Мобильная сеть | №28
