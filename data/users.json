@@ -5663,7 +5663,12 @@
   "8492988855": {
     "id": 8492988855,
     "created_at": "2026-12-31T19:15:37.328943+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2026-12-31T19:15:44.825417+00:00",
+        "expires_at": "2027-01-10T19:15:44.825383+00:00"
+      }
+    },
     "sub_token": "jXEvYhpf94wHm5CR",
     "ref_by": null,
     "ref_count": 0,
@@ -5676,7 +5681,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "",
     "first_name": "Forgotten by everyone",
     "autorenew": {}
