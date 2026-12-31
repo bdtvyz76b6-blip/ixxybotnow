@@ -3060,7 +3060,7 @@
     "ref_count": 0,
     "ref_paid": false,
     "notes": "",
-    "balance": 0,
+    "balance": 100,
     "discount": 29,
     "last_reminder": {
       "thanks": "2026-12-20T16:09:04.829767+00:00",
@@ -3073,7 +3073,14 @@
       "expired:2026-12-30T16:07:54.509049+00:00": true
     },
     "bonus_last_date": "",
-    "operations": [],
+    "operations": [
+      {
+        "amount": 100,
+        "kind": "bonus",
+        "note": "Промокод HNEWYEAR27",
+        "at": "2026-12-31T14:16:05.542984+00:00"
+      }
+    ],
     "notify": true,
     "trial_used": true,
     "purchases_count": 1,
