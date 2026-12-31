@@ -1,5 +1,5 @@
 #profile-title: base64:8J2QlfCdkIjwnZCB8J2QhPCdkI3wnZCE8J2QkyDCtyDwnZCS8J2Qk/CdkIDwnZCN8J2Qg/CdkIDwnZCR8J2Qgw==
-#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMzEuMTIuMjAyNiDCtyDQvtGB0YLQsNC70L7RgdGMIDUg0Yc=
+#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMzEuMTIuMjAyNiDCtyDQvtGB0YLQsNC70L7RgdGMIDQg0Yc=
 #profile-update-interval: 6
 vless://cde08c71-e72e-4971-a4c0-dda0439f4e6e@121.127.37.167:8443?encryption=none&security=reality&fp=chrome&pbk=JovEE5o-OXOtjCVcL9OBCQwRQpWzc5XB2Bc_zIuZTgA&sni=www.microsoft.com&sid=1869aabdbc8a4fc5&type=xhttp&path=%2F4b64c814b1f9&mode=auto#🇭🇰 → Гонконг | №1
 vless://76e9d6f8-cdab-4628-bcda-33b3b72a58bb@199.232.211.52:443?encryption=none&security=tls&type=xhttp&host=p1s2s.gov.tm&path=%2F&mode=packet-up&fp=chrome&alpn=h3&sni=cdn.steamstatic.com#🇸🇴 → Мобильная сеть | №2
