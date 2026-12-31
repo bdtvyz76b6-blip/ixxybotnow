@@ -3053,6 +3053,10 @@
       "supra": {
         "started_at": "2026-12-20T16:07:54.509067+00:00",
         "expires_at": "2026-12-30T16:07:54.509049+00:00"
+      },
+      "basic": {
+        "started_at": "2026-12-31T14:16:56.715834+00:00",
+        "expires_at": "2027-02-14T14:16:56.715805+00:00"
       }
     },
     "sub_token": "-L4wdJ0lqjmi96oS",
@@ -3089,7 +3093,7 @@
     ],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 1,
+    "purchases_count": 2,
     "username": "G1s1gyy",
     "first_name": "G1s1gyy",
     "autorenew": {}
