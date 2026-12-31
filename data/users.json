@@ -2934,7 +2934,7 @@
     "subs": {
       "supra": {
         "started_at": "2026-12-13T20:07:59.759216+00:00",
-        "expires_at": "2027-01-21T15:00:34.303676+00:00"
+        "expires_at": "2027-01-28T15:00:34.303676+00:00"
       }
     },
     "sub_token": "2merbm3p-pJz3O0m",
@@ -2958,7 +2958,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 4,
+    "purchases_count": 5,
     "username": "Onemaywtwink",
     "first_name": "1mayw",
     "autorenew": {},
