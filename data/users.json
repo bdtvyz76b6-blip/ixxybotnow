@@ -5605,5 +5605,26 @@
     "username": "x_X_x_Game_Not_Over_x_X_x",
     "first_name": "​◤ 𝟡𝕀_𝟛𝕁𝕝𝕠𝕦_𝕟𝕒𝕡𝕖ℍ𝕓 ◢",
     "autorenew": {}
+  },
+  "5071667441": {
+    "id": 5071667441,
+    "created_at": "2026-12-31T12:21:01.360210+00:00",
+    "subs": {},
+    "sub_token": "5PNfKSnDqoQDLi0g",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "Skibiditalchoc",
+    "first_name": "Floppa",
+    "autorenew": {}
   }
 }
