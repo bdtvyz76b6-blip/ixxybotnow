@@ -1,5 +1,5 @@
 #profile-title: base64:8J2QlfCdkIjwnZCB8J2QhPCdkI3wnZCE8J2QkyDCtyDwnZCS8J2Qk/CdkIDwnZCN8J2Qg/CdkIDwnZCR8J2Qgw==
-#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMDEuMDEuMjAyNyDCtyDQvtGB0YLQsNC70L7RgdGMIDEg0LTQtdC90Yw=
+#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMDEuMDEuMjAyNyDCtyDQvtGB0YLQsNC70L7RgdGMIDIyINGH
 #profile-update-interval: 6
 vless://1569a5ba-e2c8-4f86-8f93-0338e52fa56f@201.4.100.10:8443?encryption=none&flow=xtls-rprx-vision&security=reality&fp=firefox&pbk=ggxc7Yadzxa4eWjyjaridRdSm2Rr8VRxnDwz2wSYKmg&sni=betmenvpn.store&sid=20ca956707918894&type=tcp#🇩🇪 → Германия | №1
 vless://1569a5ba-e2c8-4f86-8f93-0338e52fa56f@179.255.189.70:8443?encryption=none&flow=xtls-rprx-vision&security=reality&fp=firefox&pbk=16U2J_j8ij5yAgP9iGXl3eeEpc2QlvvP5OMntCcp0FI&sni=betmenvpn.store&sid=b0d260953725de12&type=tcp#🇩🇪 → Германия | №2
