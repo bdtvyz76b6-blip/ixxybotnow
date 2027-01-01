@@ -5711,5 +5711,26 @@
     "username": "",
     "first_name": "Forgotten by everyone",
     "autorenew": {}
+  },
+  "7060890476": {
+    "id": 7060890476,
+    "created_at": "2027-01-01T08:40:52.374129+00:00",
+    "subs": {},
+    "sub_token": "LwmztLeAw20A1wW-",
+    "ref_by": null,
+    "ref_count": 0,
+    "ref_paid": false,
+    "notes": "",
+    "balance": 0,
+    "discount": 0,
+    "last_reminder": {},
+    "bonus_last_date": "",
+    "operations": [],
+    "notify": true,
+    "trial_used": false,
+    "purchases_count": 0,
+    "username": "qeue4",
+    "first_name": "Артём",
+    "autorenew": {}
   }
 }
