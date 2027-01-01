@@ -5715,7 +5715,12 @@
   "7060890476": {
     "id": 7060890476,
     "created_at": "2027-01-01T08:40:52.374129+00:00",
-    "subs": {},
+    "subs": {
+      "supra": {
+        "started_at": "2027-01-01T08:40:58.558504+00:00",
+        "expires_at": "2027-01-11T08:40:58.558489+00:00"
+      }
+    },
     "sub_token": "LwmztLeAw20A1wW-",
     "ref_by": null,
     "ref_count": 0,
@@ -5728,7 +5733,7 @@
     "operations": [],
     "notify": true,
     "trial_used": true,
-    "purchases_count": 0,
+    "purchases_count": 1,
     "username": "qeue4",
     "first_name": "Артём",
     "autorenew": {}
