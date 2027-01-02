@@ -5810,7 +5810,9 @@
     "notes": "",
     "balance": 0,
     "discount": 0,
-    "last_reminder": {},
+    "last_reminder": {
+      "nudge": "2027-01-02T09:09:28.480232+00:00"
+    },
     "bonus_last_date": "",
     "operations": [],
     "notify": true,
