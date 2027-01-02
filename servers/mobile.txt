@@ -1,5 +1,7 @@
 vless://47dd39e9-0f0e-4694-bc76-56dcdd335f9b@cdn578.birtix-vids.net:21312?encryption=none&flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw&sid=bd989ea279a85b8f&type=tcp#🇩🇪 🔥 Обход LTE | №1
 
-vless://47dd39e9-0f0e-4694-bc76-56dcdd335f9b@cdn577.birtix-vids.net:21311?encryption=none&flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw&sid=bd989ea279a85b8f&type=tcp#🇵🇱 🔥 Обход LTE | №2
+vless://47dd39e9-0f0e-4694-bc76-56dcdd335f9b@cdn577.birtix-vids.net:21311?encryption=none&flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw&sid=bd989ea279a85b8f&type=tcp#🇷🇴 🔥 Обход LTE | №2
 
-vless://47dd39e9-0f0e-4694-bc76-56dcdd335f9b@cdn579.birtix-vids.net:12411?encryption=none&flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw&sid=bd989ea279a85b8f&type=tcp#🇬🇧 🔥 Обход LTE | №3
+vless://47dd39e9-0f0e-4694-bc76-56dcdd335f9b@cdn577.birtix-vids.net:21311?encryption=none&flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw&sid=bd989ea279a85b8f&type=tcp#🇵🇱 🔥 Обход LTE | №3
+
+vless://47dd39e9-0f0e-4694-bc76-56dcdd335f9b@cdn579.birtix-vids.net:12411?encryption=none&flow=xtls-rprx-vision&security=reality&sni=passport.yandex.ru&fp=firefox&pbk=HGCO5edh4RTOcNZD1vrW_rswVJY79J4umyV6Fa8h0yw&sid=bd989ea279a85b8f&type=tcp#🇬🇧 🔥 Обход LTE | №4
