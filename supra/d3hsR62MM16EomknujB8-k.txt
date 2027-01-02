@@ -1,5 +1,5 @@
 #profile-title: base64:8J2QlfCdkIjwnZCB8J2QhPCdkI3wnZCE8J2QkyDCtyDwnZCS8J2Qk/CdkIDwnZCN8J2Qg/CdkIDwnZCR8J2Qgw==
-#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMjYuMTEuMjExOSDCtyDQvtGB0YLQsNC70L7RgdGMIDMzOTMxINC00LXQvdGM
+#announce: base64:0JTQvtGB0YLRg9C/INCw0LrRgtC40LLQtdC9INC00L4gMjYuMTEuMjExOSDCtyDQvtGB0YLQsNC70L7RgdGMIDMzOTI5INC00L3QtdC5
 #profile-update-interval: 6
 vless://47dd39e9-0f0e-4694-bc76-56dcdd335f9b@83.98.128.144:16697?encryption=none&flow=xtls-rprx-vision&security=reality&sni=google.com&fp=firefox&pbk=iZe7mqtTId-pNQ9Mnm0ccxWsIhTwVA9-eYi8Ry-aiRY&sid=963369ec6f53b3d9&type=tcp#🇩🇪 ⚡ Германия | №1
 vless://47dd39e9-0f0e-4694-bc76-56dcdd335f9b@83.98.128.144:13545?encryption=none&flow=xtls-rprx-vision&security=reality&sni=google.com&fp=firefox&pbk=Bp8M41rLpOEg43Sm1DN12zBVj9xWnrznxxJCNXazpy8&sid=a63b798aa35e2f9b&type=tcp#🇫🇮 ❄️ Финляндия | №2
